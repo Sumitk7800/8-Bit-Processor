@@ -1,0 +1,5 @@
+*.vcd
+processor_sim
+*.log
+netlist.v
+constraint.sdc
